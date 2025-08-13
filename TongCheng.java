@@ -1,3 +1,4 @@
+/* date:2025-08-13 */
 public class TongCheng {
     public static void main(String[] args) {
         int[] test = {5, 7, 7, 8, 8, 10};

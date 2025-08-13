@@ -1,5 +1,7 @@
 import java.util.Random;
 
+/* date:2025-08-13 */
+
 public class AviaGames {
     public static void main(String[] args) {
         System.out.println("小写字母：" + generateLowerCase(6));
